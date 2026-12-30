@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="PFE Connect : organisation et suivi des soutenances de projets de fin d’études.">
+    <title>PFE Connect — Accueil</title>
+    <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- En-tête et menu communs -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="PFE Connect — Accueil"
+          ><span class="brand-mark" aria-hidden="true">PFE</span
+          ><span>PFE<strong>Connect</strong><small>ESEN · Manouba</small></span></a
+        >
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navigation">
+          ☰ Menu
+        </button>
+        <nav id="navigation" aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html" aria-current="page">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="services.html">Soutenances</a></li>
+            <li><a href="suivi.html">Suivi</a></li>
+            <li><a href="projets.html">Projets PFE</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="connexion.html">Connexion</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary header-login" href="connexion.html">Mon espace <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <main class="main container" id="pageAccueil">
+      <div class="session-row">
+        <div class="session-label"><span class="dot live"></span> Session de juin 2027 · 15 juin</div>
+        <div class="session-actions">
+          <span class="demo-note">Données de démonstration</span
+          ><button class="btn btn-outline" id="openSimulation" type="button">Tester une mise à jour</button>
+        </div>
+      </div>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-texte">
+          <h1 id="hero-title">Vos soutenances,<br>au bon moment.</h1>
+          <p>
+            Retrouvez les informations essentielles sur les soutenances de projets de fin d’études : avancement, disponibilité des
+            salles et changements de dernière minute.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#suivi">Suivre la session <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="projets.html">Explorer les projets PFE <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-side">
+          <article class="session-card">
+            <div class="session-card-top">
+              <span>Session du jour</span
+              ><span class="session-status" id="sessionStatus"><span class="dot"></span> En cours</span>
+            </div>
+            <h2>Mardi 15 juin 2027</h2>
+            <p>ESEN · Campus universitaire de la Manouba</p>
+            <div class="progress-info"><span>Avancement global</span><strong id="progressPercent">0 %</strong></div>
+            <div
+              class="progress-track"
+              id="progressBar"
+              role="progressbar"
+              aria-label="Avancement global"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <p id="progressText">Calcul en cours…</p>
+            <div class="hero-divider"></div>
+            <div class="hero-bottom"><span>Salles mobilisées</span><strong id="heroRooms">—</strong></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="suivi" aria-labelledby="stats-title">
+        <div class="section-title">
+          <h2 id="stats-title">Vue d’ensemble</h2>
+          <p id="lastUpdate">État initial de la session</p>
+        </div>
+        <div class="stats">
+          <article class="stat">
+            <div class="stat-header"><span>Total des soutenances</span><span class="stat-icon" aria-hidden="true">▦</span></div>
+            <div class="stat-value" id="total">—</div>
+            <p>Prévues pour la journée</p>
+          </article>
+          <article class="stat">
+            <div class="stat-header"><span>En cours</span><span class="stat-icon" aria-hidden="true">▷</span></div>
+            <div class="stat-value" id="inProgress">—</div>
+            <p>Présentations en cours</p>
+          </article>
+          <article class="stat">
+            <div class="stat-header"><span>Terminées</span><span class="stat-icon" aria-hidden="true">✓</span></div>
+            <div class="stat-value" id="completed">—</div>
+            <p>Soutenances clôturées</p>
+          </article>
+          <article class="stat">
+            <div class="stat-header"><span>En retard</span><span class="stat-icon" aria-hidden="true">◷</span></div>
+            <div class="stat-value" id="delayed">—</div>
+            <p>En attente avec un retard</p>
+          </article>
+        </div>
+      </section>
+      <section class="section dashboard" aria-label="Alertes et disponibilité des salles">
+        <article class="panel">
+          <div class="panel-title">
+            <h2>Alertes et changements</h2>
+            <span class="count" id="alertCount">0 alerte</span>
+          </div>
+          <div id="alertList" class="alert-list" aria-live="polite"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-title">
+            <h2>État des salles</h2>
+            <span class="count" id="roomCount">0 salle</span>
+          </div>
+          <div class="room-summary" id="roomSummary"></div>
+          <div class="room-grid" id="roomGrid" aria-live="polite"></div>
+          <div class="room-footer">
+            <span>Disponibilité calculée selon les statuts.</span
+            ><button class="btn-text" id="refreshButton" type="button">Actualiser ↻</button>
+          </div>
+        </article>
+      </section>
+      <section class="section" aria-labelledby="quick-title">
+        <div class="section-title"><h2 id="quick-title">Accès aux espaces</h2></div>
+        <div class="quick-grid">
+          <a class="quick" href="connexion.html?role=etudiant"
+            ><span class="quick-symbol" aria-hidden="true">↑</span>
+            <div>
+              <h3>Espace étudiant</h3>
+              <p>Déposer et suivre mon rapport PFE</p>
+            </div>
+            <span class="arrow" aria-hidden="true">›</span></a
+          >
+          <a class="quick" href="connexion.html?role=enseignant"
+            ><span class="quick-symbol" aria-hidden="true">✓</span>
+            <div>
+              <h3>Espace enseignant</h3>
+              <p>Consulter et valider les rapports</p>
+            </div>
+            <span class="arrow" aria-hidden="true">›</span></a
+          >
+          <a class="quick" href="suivi.html"
+            ><span class="quick-symbol" aria-hidden="true">▦</span>
+            <div>
+              <h3>Suivi détaillé</h3>
+              <p>Consulter une soutenance et son jury</p>
+            </div>
+            <span class="arrow" aria-hidden="true">›</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <!-- Pied de page commun -->
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark" aria-hidden="true">PFE</span><span>PFE<strong>Connect</strong></span></a
+        >
+        <p>Projet académique L2BC · ESEN · Démonstration</p>
+        <div class="footer-links">
+          <a href="apropos.html">À propos</a><a href="contact.html">Contact</a><a href="index.html#suivi">État de la session</a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="simulationDialog" aria-labelledby="simulation-title">
+      <div class="dialog-content">
+        <div class="dialog-head">
+          <h2 id="simulation-title">Tester une mise à jour</h2>
+          <button type="button" class="close-dialog" name="boutonFermer" data-close="simulationDialog" aria-label="Fermer">
+            ×
+          </button>
+        </div>
+        <p>
+          Choisissez un scénario pour observer les changements de la page. Ils restent uniquement en mémoire et disparaissent
+          lorsque la page est rechargée.
+        </p>
+        <label for="scenarioSelect">Scénario de test</label>
+        <select id="scenarioSelect">
+          <option value="finish">Terminer une soutenance en cours</option>
+          <option value="delay">Ajouter 15 minutes de retard</option>
+          <option value="move">Changer la salle d’une soutenance programmée</option>
+          <option value="start">Démarrer une soutenance programmée</option>
+        </select>
+        <div class="dialog-actions">
+          <button type="button" class="btn btn-outline" id="resetButton">Réinitialiser</button
+          ><button type="button" class="btn btn-primary" id="applyButton">Appliquer</button>
+        </div>
+        <p id="simulationFeedback" role="status"></p>
+      </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+  </body>
+</html>
