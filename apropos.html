@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Histoire, mission, valeurs et équipe du projet PFE Connect.">
+    <title>PFE Connect — À propos</title>
+    <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- En-tête et menu communs -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="PFE Connect — Accueil"
+          ><span class="brand-mark" aria-hidden="true">PFE</span
+          ><span>PFE<strong>Connect</strong><small>ESEN · Manouba</small></span></a
+        >
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navigation">
+          ☰ Menu
+        </button>
+        <nav id="navigation" aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html" aria-current="page">À propos</a></li>
+            <li><a href="services.html">Soutenances</a></li>
+            <li><a href="suivi.html">Suivi</a></li>
+            <li><a href="projets.html">Projets PFE</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="connexion.html">Connexion</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary header-login" href="connexion.html">Mon espace <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <main class="main container" id="pageApropos">
+      <div class="breadcrumb"><a href="index.html">Accueil</a><span aria-hidden="true">›</span><span>À propos</span></div>
+      <section class="page-hero">
+        <div>
+          <h1>À propos de PFE Connect</h1>
+          <p>
+            Un projet étudiant pour réunir au même endroit le dépôt des rapports, le programme des soutenances et la bibliothèque
+            des PFE.
+          </p>
+        </div>
+        <a class="btn btn-ghost" href="#equipe">Rencontrer l’équipe <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="section deux-colonnes" aria-labelledby="histoire">
+        <article class="panel texte">
+          <h2 id="histoire">Notre histoire</h2>
+          <p>
+            PFE Connect est né dans le cadre du <strong>projet web de L2 Business Computing</strong>, à l’ESEN. Notre point de
+            départ est une situation que beaucoup d’étudiants connaissent : un horaire sur une affiche, une salle modifiée par
+            message, un rapport envoyé par e-mail.
+          </p>
+          <p>
+            Nous avons imaginé un site unique où chacun retrouve <em>la bonne information au bon moment</em>. Le site présente
+            toute la chaîne, du dépôt du rapport à la soutenance publique, avec des données entièrement fictives.
+          </p>
+          <h3>Nos objectifs</h3>
+          <ul>
+            <li>Rendre le programme des soutenances lisible en quelques secondes.</li>
+            <li>Signaler clairement les retards et les changements de salle.</li>
+            <li>Simplifier l’échange entre l’étudiant et son encadrant.</li>
+            <li>Valoriser les projets terminés dans une bibliothèque ouverte.</li>
+          </ul>
+        </article>
+        <figure class="illustration">
+          <img
+            src="images/galerie/travail-equipe.svg"
+            alt="Quatre étudiants réunis autour d’une table avec leurs ordinateurs"
+            width="800"
+            height="540">
+        </figure>
+      </section>
+      <section class="section" aria-labelledby="mission">
+        <div class="section-title"><h2 id="mission">Notre mission et nos valeurs</h2></div>
+        <div class="grille-trois">
+          <article class="carte">
+            <span class="quick-symbol"
+              ><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" />
+                <circle cx="12" cy="12" r="3" /></svg
+            ></span>
+            <h3>Clarté</h3>
+            <p>Une information par écran, des statuts écrits en toutes lettres et des filtres simples.</p>
+          </article>
+          <article class="carte">
+            <span class="quick-symbol"
+              ><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <circle cx="9" cy="8" r="3.500" />
+                <path
+                  d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2.200.8 3.500 2.700 3.500 5.500"
+                /></svg
+            ></span>
+            <h3>Coopération</h3>
+            <p>Étudiants, enseignants et administration s’appuient sur les mêmes informations.</p>
+          </article>
+          <article class="carte">
+            <span class="quick-symbol"
+              ><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z" />
+                <path d="M8.500 12l2.500 2.500 4.500-5" /></svg
+            ></span>
+            <h3>Fiabilité</h3>
+            <p>Les créneaux en conflit sont refusés et chaque correction demandée est expliquée.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section deux-colonnes" aria-labelledby="processus">
+        <article class="panel">
+          <div class="panel-title"><h2 id="processus">Les étapes d’un PFE</h2></div>
+          <ol class="etapes">
+            <li><strong>Dépôt du dossier</strong>L’étudiant présente son projet et joint son rapport PDF.</li>
+            <li><strong>Vérification</strong>L’encadrant valide le rapport ou demande une correction motivée.</li>
+            <li><strong>Planification</strong>L’administration choisit un créneau, une salle et un jury disponibles.</li>
+            <li><strong>Soutenance</strong>Le public suit les horaires, les retards et les changements de salle.</li>
+            <li><strong>Publication</strong>Les projets autorisés rejoignent la bibliothèque.</li>
+          </ol>
+        </article>
+        <article class="panel texte">
+          <h2>Repères techniques</h2>
+          <h3>Un site statique</h3>
+          <p>16 pages en HTML5, CSS3 et JavaScript natif.</p>
+          <h4>Les données</h4>
+          <p>Des tableaux d’objets fictifs, reliés par leurs identifiants.</p>
+          <h5>Aucun stockage</h5>
+          <p>Recharger une page restaure les données de départ.</p>
+          <h6>À savoir</h6>
+          <p>Aucun compte réel n’est créé et aucun fichier n’est envoyé.</p>
+          <p>
+            <a class="lien" href="https://www.uma.rnu.tn" target="_blank" rel="noopener"
+              >Site de l’Université de la Manouba <span aria-hidden="true">↗</span></a
+            >
+          </p>
+        </article>
+      </section>
+      <section class="section" id="equipe" aria-labelledby="equipe-titre">
+        <div class="section-title">
+          <h2 id="equipe-titre">L’équipe</h2>
+          <p>Trois membres, trois responsabilités</p>
+        </div>
+        <div class="grille-trois">
+          <article class="carte">
+            <div class="membre-tete">
+              <img
+                class="avatar avatar-grand"
+                src="images/equipe/oumaima-ben-tili.jpg"
+                alt="Portrait d’Oumaima Ben Tili"
+                width="240"
+                height="240">
+              <div>
+                <h3>Oumaima Ben Tili</h3>
+                <p>Chef de projet · Référent JavaScript</p>
+              </div>
+            </div>
+            <p>Coordonne le projet, prépare les données et supervise les fonctions JavaScript.</p>
+            <p class="secondary">Accueil, À propos, Suivi, Détail soutenance, Planification</p>
+          </article>
+          <article class="carte">
+            <div class="membre-tete">
+              <img
+                class="avatar avatar-grand"
+                src="images/equipe/ranim-machraoui.jpg"
+                alt="Portrait de Ranim Machraoui"
+                width="240"
+                height="240">
+              <div>
+                <h3>Ranim Machraoui</h3>
+                <p>Intégration HTML</p>
+              </div>
+            </div>
+            <p>Structure les pages, le gabarit commun et les formulaires.</p>
+            <p class="secondary">Soutenances, Galerie, Bibliothèque, Détail projet, Connexion, Inscription</p>
+          </article>
+          <article class="carte">
+            <div class="membre-tete">
+              <img
+                class="avatar avatar-grand"
+                src="images/equipe/ines-elaid.jpg"
+                alt="Portrait d’Ines Elaid"
+                width="156"
+                height="156">
+              <div>
+                <h3>Ines Elaid</h3>
+                <p>Référent CSS</p>
+              </div>
+            </div>
+            <p>Porte la charte graphique, les composants et l’affichage sur mobile.</p>
+            <p class="secondary">Contact, Espace étudiant, Dépôt, Espace enseignant, Vérification</p>
+          </article>
+        </div>
+      </section>
+      <div class="section citation">
+        <blockquote>
+          « Une soutenance se prépare pendant des mois : <br>elle mérite mieux qu’un horaire introuvable. »
+        </blockquote>
+        <cite>L’équipe PFE Connect</cite>
+      </div>
+    </main>
+    <!-- Pied de page commun -->
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark" aria-hidden="true">PFE</span><span>PFE<strong>Connect</strong></span></a
+        >
+        <p>Projet académique L2BC · ESEN · Démonstration</p>
+        <div class="footer-links">
+          <a href="apropos.html">À propos</a><a href="contact.html">Contact</a><a href="index.html#suivi">État de la session</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
